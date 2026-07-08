@@ -1,0 +1,28 @@
+# FC Mobile Bot Configuration
+
+bot:
+  name: "FC Mobile Bot"
+  version: "1.0.0"
+  debug_mode: false
+
+vision:
+  template_threshold: 0.85
+  ocr_language: "eng"
+  screenshot_interval: 0.5
+
+controller:
+  mode: "pc"  # pc atau android
+  adb_device: null
+  click_duration: 0.1
+
+tasks:
+  auto_match: true
+  match_type: "vs_attack"  # vs_attack, head_to_head, event
+  daily_objectives: true
+  use_boosters: false
+  auto_substitute: true
+
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  file: "logs/bot.log"
+  console_output: true
