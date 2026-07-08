@@ -1,0 +1,32 @@
+# Core dependencies
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+pyyaml>=6.0
+pyautogui>=0.9.54
+adb-shell>=0.4.3
+pure-adb>=2.1.1
+
+# Computer Vision & ML
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.0.0  # YOLOv8 for object detection
+
+# OCR
+easyocr>=1.7.0
+pytesseract>=0.3.10
+
+# Async & Concurrency
+asyncio>=3.4.3
+aiohttp>=3.8.0
+
+# Logging & Monitoring
+loguru>=0.7.0
+psutil>=5.9.0
+
+# Configuration & Validation
+pydantic>=2.0.0
+
+# Testing (optional)
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
